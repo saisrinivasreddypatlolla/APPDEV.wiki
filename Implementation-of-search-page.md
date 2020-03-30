@@ -17,4 +17,4 @@ A search button along with a input box is provided in the page, allowing him to 
 1. When user clicks on a particular anchor tag. Primary Key book is passed to the BookPage to render
 1. BookPage will display the details of book. BookPage implimentation is here.
 
-**Current status:**  Till now we have completed user registration and login pages for the user. Now, we have to implement the search page to search book. Below are the steps to implement search page:
+**Current status:**  Till now we have completed user registration and login pages for the user. Now, we have to implement the search page to search book
