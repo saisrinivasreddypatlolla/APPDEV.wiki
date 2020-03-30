@@ -1,6 +1,20 @@
-# Implementation of Search Page:
+# Search Page
+This page will be shown only to the logged in user, it helps the user to search for a specific book he is interested in with the help of ISBN,Title or Author of the book. 
+# Design
+Search page contains a Drop down box, allowing him to choose type of search. User can choose between given options
+* ISBN of a Book
+* Title of a Book
+* Author of a Book
 
-Once a user has logged in, they should be taken to a page where they can search for a book. Users should be able to type in the ISBN number of a book, the title of a book, or the author of a book. After performing the search, your website should display a list of possible matching results, or some sort of message if there were no matches. If the user typed in only part of a title, ISBN, or author name, your search page should find matches for those as well!
+A search button along with a input box is provided in the page, allowing him to enter the input and make search.
+
+# Implementation
+
+1. Search can be made with the help of LIKE keyword.
+1. If the search is successful then results are shown else user is intimated with message ' No Results Found! '
+1. Search should find the results for partially filled inputs
+1. Results of the search are then attached with a anchor tags and are shown to the user
+1. When user clicks on a particular anchor tag. Primary Key book is passed to the BookPage to render
+1. BookPage will display the details of book. BookPage implimentation is here.
 
 **Current status:**  Till now we have completed user registration and login pages for the user. Now, we have to implement the search page to search book. Below are the steps to implement search page:
-* After the user logged in the browser should redirect to search page. In search page we have a search box and a button
