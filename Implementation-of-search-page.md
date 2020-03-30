@@ -18,3 +18,8 @@ A search button along with a input box is provided in the page, allowing him to 
 1. BookPage will display the details of book. BookPage implimentation is [here.](https://github.com/saisrinivasreddypatlolla/APPDEV/wiki/Implementation-of-Book-page)
 
 **Current status:**  Till now we have completed user registration and login pages for the user. Now, we have to implement the search page to search book
+
+
+# Testing
+Testing can be made to check wether the code written is behaving as per the expectations.
+Here we can check with some test case including a completed search, partial search and a search with no results found. 
